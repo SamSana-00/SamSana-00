@@ -1,7 +1,14 @@
-## Hi there 👋
+# Hi, I'm Samreen Sana 👋
+
+🎓 Final Year B.Tech Student in Computer Science and Design
+
+💻 AI | Open Source | IOT | Full Stack Development
+
+🚀 Google Cloud Arcade Legend | GSSoC Contributor | Hackathon Enthusiast
+
 
 # 💫 About Me:
-🔭 I'm currently working on AI-powered applications, Open Source contributions, and Full Stack Development projects.<br><br>👯 I'm looking to collaborate on AI/ML, Cloud Computing, Web Development, and Open Source projects.<br><br>🌱 I'm currently learning Advanced Python, Data Structures & Algorithms, Full Stack Development, and Google Cloud Technologies.<br><br>💬 Ask me about Python, Flask, GitHub, Open Source, AI Projects, and Google Cloud.<br><br>🏆 Google Cloud Arcade Legend | GSSoC Contributor | Eco Champion Hackathon 2026 Runner-Up.<br><br>⚡ Fun fact: I enjoy turning innovative ideas into practical solutions that create real-world impact.<br>
+🔭 I'm currently working on AI-powered applications, Open Source contributions, and Full Stack Development projects.<br><br>👯 I'm looking to collaborate on AI/ML, Cloud Computing, Web Development, and Open Source projects.<br><br>🌱 I'm currently strengthening my skills in Data Structures & Algorithms, Full Stack Development, IOT, and AI Applications.<br><br>💬 Ask me about Python, Flask, GitHub, Open Source, AI Projects, and Google Cloud.<br><br>🏆 Google Cloud Arcade Legend | GSSoC Contributor | Eco Champion Hackathon 2026 Runner-Up.<br><br>⚡ Fun fact: I enjoy turning innovative ideas into practical solutions that create real-world impact.<br>
 
 
 ## 🌐 Socials:
